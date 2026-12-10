@@ -2,7 +2,7 @@ Abandonner
 Accompagner
 Activer
 Accepter
-Embuscade
+Tendre une embuscade
 Arriver
 Assister
 Attaquer
@@ -36,7 +36,7 @@ Perturber
 Se méfier
 Diviser
 Laisser tomber
-être facile
+Faciliter
 Dynamiser
 S'échapper
 Exposer
@@ -46,7 +46,7 @@ Fuir
 Libérer
 Guider
 Nuire
-Guider
+Guérir
 Entraver
 Imiter
 Emprisonner
@@ -58,7 +58,7 @@ Inspecter
 Envahir
 Partir
 Appâter
-Malutiliser
+Abuser
 Déplacer
 Négliger
 Observer
